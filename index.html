@@ -109,7 +109,7 @@
           <li class="member">
             <div class="avatar" aria-hidden="true">KM</div>
             <h3>Kwesi Mireku</h3>
-            <p class="placeholder">Bio coming soon. One or two sentences on major, role on the project and interests.</p>
+            <p class="placeholder">Computer Science major. Analyzed changes in the Greynet over time.</p>
           </li>
         </ul>
 
@@ -147,12 +147,13 @@
       2. Find its entry below and replace the whole <li class="doc is-pending"> ... </li> with:
 
          <li class="doc">
-           <a href="assets/docs/project-proposal.pdf">
+           <a href="assets/docs/project-proposal.pdf" download>
              <span class="doc-title">Project proposal</span>
              <span class="doc-meta">PDF · updated Month YYYY</span>
            </a>
          </li>
 
+      The download attribute makes the link save the file; leave it out to open the PDF in the browser.
       For something hosted elsewhere (a published paper, Google Slides), use the full URL as the href
       and add target="_blank" rel="noopener" to the <a>.
     -->
@@ -160,8 +161,14 @@
       <div class="wrap">
         <p class="kicker">04</p>
         <h2>Report</h2>
-        <p class="section-intro">The current version of our project proposal.
+        <p class="section-intro">Our latest milestone report and project proposal.</p>
         <ul class="docs">
+          <li class="doc">
+            <a href="assets/docs/milestone-3-report.pdf" download>
+              <span class="doc-title">Milestone 3 report</span>
+              <span class="doc-meta">PDF · updated December 2026</span>
+            </a>
+          </li>
           <li class="doc is-pending">
             <span class="doc-title">Project proposal</span>
             <span class="doc-meta">Not yet posted</span>
@@ -178,18 +185,28 @@
 
         <h3 class="sub">Presentations</h3>
         <ul class="docs">
-          <li class="doc is-pending">
-            <span class="doc-title">Status report presentation</span>
-            <span class="doc-meta">Not yet posted</span>
+          <li class="doc">
+            <a href="assets/docs/status-update-presentation.pdf" download>
+              <span class="doc-title">Status report presentation</span>
+              <span class="doc-meta">PDF · updated November 2026</span>
+            </a>
           </li>
         </ul>
 
         <h3 class="sub">Research papers and other resources</h3>
         <ul class="docs">
           <!-- Copy this entry once per paper or resource. -->
-          <li class="doc is-pending">
-            <span class="doc-title">Research papers</span>
-            <span class="doc-meta">Not yet posted</span>
+          <li class="doc">
+            <a href="https://catalog.caida.org/paper/2026_through_smaller_lens/" target="_blank" rel="noopener">
+              <span class="doc-title">Through a Smaller Lens: Revisiting Opportunistic Analysis using Network Telescopes</span>
+              <span class="doc-meta">Degen, Kempen, claffy, Mok et al. · PAM 2026 · CAIDA catalog</span>
+            </a>
+          </li>
+          <li class="doc">
+            <a href="https://catalog.caida.org/paper/2026_multi_cloud_view_internet_background_radiation/" target="_blank" rel="noopener">
+              <span class="doc-title">A Multi-Cloud View of Internet Background Radiation</span>
+              <span class="doc-meta">Kempen, Mok, Degen, Jafri, Holz · TMA 2026 · CAIDA catalog</span>
+            </a>
           </li>
           <li class="doc is-pending">
             <span class="doc-title">Other useful materials</span>
